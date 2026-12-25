@@ -45,3 +45,11 @@ The dashboard includes:
 
 ## Project Objective
 To demonstrate practical data analytics skills by transforming product pricing data into meaningful business insights using Python, SQL, and Power BI.
+
+## Power BI Dashboard Preview
+
+### 1. Price Overview
+![Price Overview](price_overview.png)
+
+### 2. Product & Store Analysis
+![Product & Store Analysis](product_store_analysis.png)
